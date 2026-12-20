@@ -2,6 +2,7 @@
 name = "nm-api"
 version = "0.1.0"
 edition = "2024"
+license.workspace = true
 
 [dependencies]
 nm-core = { path = "../nm-core" }
